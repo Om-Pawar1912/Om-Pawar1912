@@ -11,7 +11,7 @@
 
 ### 🛠️ Skills & Technologies
 
- -   **Programming: **Python, SQL, JavaScript.
+ -   **Programming:** Python, SQL, JavaScript.
  -   **Data Analytics:** Data Cleaning, Data Preprocessing, EDA, and Data Visualization.
  -   **Python Libraries:** NumPy, Pandas, Matplotlib, and Seaborn.
  -   **Business Intelligence:** Power BI, Interactive Dashboards, and KPI Tracking.
