@@ -11,11 +11,13 @@
 
 ### 🛠️ Skills & Technologies
 
-- **Programming Languages:** Java, Python, JavaScript
-- **Frontend:** HTML, CSS, React.js, Tailwind CSS
-- **Data Science:** NumPy, Pandas, Matplotlib, Seaborn
-- **Machine Learning:** Machine Learning Algorithms, Model Building
-- **Computer Science:** Data Structures & Algorithms
+ -   **Programming: **Python, SQL, JavaScript.
+ -   **Data Analytics:** Data Cleaning, Data Preprocessing, EDA, and Data Visualization.
+ -   **Python Libraries:** NumPy, Pandas, Matplotlib, and Seaborn.
+ -   **Business Intelligence:** Power BI, Interactive Dashboards, and KPI Tracking.
+ -   **Web Development:** HTML, CSS, and React.js.
+ -   **AI & Machine Learning:** Exploring intelligent applications and data-driven solutions.
+ -   **Tools:** Git, GitHub, and VS Code.
 
 ---
 
